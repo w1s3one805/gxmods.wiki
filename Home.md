@@ -1,0 +1,24 @@
+Welcome to the gxmods wiki!
+
+gh repo clone w1s3one805/gxmods
+
+https://github.com/w1s3one805/gxmods.git
+
+{
+  "id": "adb-ndk",
+  "enable": true,
+  "update_to": "https://github.com/Magisk-Modules-Repo/adb-ndk.git",
+  "source": "https://github.com/Magisk-Modules-Repo/adb-ndk",
+  "support": "https://github.com/Magisk-Modules-Repo/adb-ndk/issues",
+  "donate": "https://github.com/sponsors/osm0sis",
+  "screenshots": [],
+  "require": [],
+  "categories": [
+    "System"
+  ],
+  "readme": "https://raw.githubusercontent.com/Magisk-Modules-Repo/adb-ndk/master/README.md",
+  "antifeatures": [],
+  "last_update": 1698679366.0,
+  "added": 1445340430.714226137,
+  "versions": 1
+}
